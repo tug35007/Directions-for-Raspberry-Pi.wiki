@@ -23,16 +23,16 @@ Jump Wires- miscellaneous wires that carry the current to different locations
 
 
 ##Set Up 
-•	Break open clear plastic case
-•	Place raspberry pi board into case
-o	(Black spots on board generate heat), Place heat syncs on both black heat spots
-•	Place lid correctly into slot along with USB port
-•	Lid piece gets placed on top
+	* Break open clear plastic case
+	* Place raspberry pi board into case
+	1. 1. (Black spots on board generate heat), Place heat syncs on both black heat spots
+	* Place lid correctly into slot along with USB port
+	* Lid piece gets placed on top
 ##Directions for Use
-•	Take off lid and connect ribbon 
-•	Connect T Cobbler to bread board
-•	Place remaining side of ribbon onto the T Cobbler
-•	To give power plug micro USB cord into the pi and connect to power source
+	Take off lid and connect ribbon 
+	Connect T Cobbler to bread board
+	Place remaining side of ribbon onto the T Cobbler
+	To give power plug micro USB cord into the pi and connect to power source
 
 ***
 
