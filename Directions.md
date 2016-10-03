@@ -12,6 +12,8 @@ The objective of this project is learning how to correctly set up a Raspberry Pi
 
 ## Components Needed
 
+
+***
 Bread Board- rectangle shape board with slots to connect wires
 Raspberry Pi Circuit Board- green rectangle board with circuits and availability for inputs
 Clear Plastic Case- Same size as raspberry pi board
