@@ -10,7 +10,7 @@ The objective of this project is learning how to correctly set up a Raspberry Pi
 ***
 
 
-Components Needed
+## Components Needed
 
 Bread Board- rectangle shape board with slots to connect wires
 Raspberry Pi Circuit Board- green rectangle board with circuits and availability for inputs
@@ -22,13 +22,13 @@ Jump Wires- miscellaneous wires that carry the current to different locations
 ***
 
 
-Set Up 
+##Set Up 
 •	Break open clear plastic case
 •	Place raspberry pi board into case
 o	(Black spots on board generate heat), Place heat syncs on both black heat spots
 •	Place lid correctly into slot along with USB port
 •	Lid piece gets placed on top
-Directions for Use
+##Directions for Use
 •	Take off lid and connect ribbon 
 •	Connect T Cobbler to bread board
 •	Place remaining side of ribbon onto the T Cobbler
@@ -37,7 +37,7 @@ Directions for Use
 ***
 
 
-Summary
+##Summary
 The instructions given will give you the basic information to correctly assemble the Raspberry Pi. If all the instructions were followed correctly your Pi now has the capability to have information inputted on it. The next step will be to learn about the charges work and how the use of resistors and jump wires can enable more possibilities of use.
 
 
