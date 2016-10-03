@@ -14,12 +14,12 @@ The objective of this project is learning how to correctly set up a Raspberry Pi
 
 
 ***
-> Bread Board- rectangle shape board with slots to connect wires
-> Raspberry Pi Circuit Board- green rectangle board with circuits and availability for inputs
-> Clear Plastic Case- Same size as raspberry pi board
-> T Cobbler- has voltage of 5v or 3v
-> Ribbon- flexible ribbon that can connect to T Cobbler and raspberry pi circuit board
-> Jump Wires- miscellaneous wires that carry the current to different locations
+* Bread Board- rectangle shape board with slots to connect wires
+* Raspberry Pi Circuit Board- green rectangle board with circuits and availability for inputs
+* Clear Plastic Case- Same size as raspberry pi board
+* T Cobbler- has voltage of 5v or 3v
+* Ribbon- flexible ribbon that can connect to T Cobbler and raspberry pi circuit board
+* Jump Wires- miscellaneous wires that carry the current to different locations
 
 ***
 
