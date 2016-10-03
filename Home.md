@@ -1,0 +1,1 @@
+![](https://github.com/tug35007/Directions-for-Raspberry-Pi/blob/master/canakit-raspberry-pi-layout.jpg?raw=true)
