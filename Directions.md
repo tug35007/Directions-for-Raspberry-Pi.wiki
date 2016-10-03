@@ -5,7 +5,7 @@
 # Directions for Raspberry Pi
 
 
-The objective of this project is learning how to correctly set up a Raspberry Pi Kit. After completing these instructions, the Raspberry Pi will be set up to allow programs and code to be inputted onto the device. The instructions will also demonstrate how to wire the Pi to give it power.
+The objective of this project is learning how to correctly set up a Raspberry Pi Kit. After completing these instructions, the Raspberry Pi will be set up to allow programs and code to be inputted onto the device. The instructions will also demonstrate how to wire the Pi to give it power and turn on LED lights.
 
 ***
 
@@ -20,6 +20,9 @@ The objective of this project is learning how to correctly set up a Raspberry Pi
 * T Cobbler- has voltage of 5v or 3v
 * Ribbon- flexible ribbon that can connect to T Cobbler and raspberry pi circuit board
 * Jump Wires- miscellaneous wires that carry the current to different locations
+* LED- small plastic colors that have two wires coming out (one shorter and one smaller)
+* Resistor- small metal piece with a wire coming out from each side, regulates the flow of electrical current
+
 
 ***
 
@@ -35,7 +38,8 @@ The objective of this project is learning how to correctly set up a Raspberry Pi
 	*Connect T Cobbler to bread board
 	* Place remaining side of ribbon onto the T Cobbler
 	* To give power plug micro USB cord into the pi and connect to power source
-
+##Directions for LED
+Before beginning the specification of the LED will have to be read. This will tell you the maximum amount of power
 ***
 
 
