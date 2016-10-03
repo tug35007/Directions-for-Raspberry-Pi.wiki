@@ -2,10 +2,14 @@ Gabriella Farrisi
 10/3/16
 
 Directions for Raspberry Pi
+***
+
 
 The objective of this project is learning how to correctly set up a Raspberry Pi Kit. After completing these instructions, the Raspberry Pi will be set up to allow programs and code to be inputted onto the device. The instructions will also demonstrate how to wire the Pi to give it power.
 
 Components Needed
+***
+
 Bread Board- rectangle shape board with slots to connect wires
 Raspberry Pi Circuit Board- green rectangle board with circuits and availability for inputs
 Clear Plastic Case- Same size as raspberry pi board
@@ -27,3 +31,19 @@ Directions for Use
 
 Summary
 The instructions given will give you the basic information to correctly assemble the Raspberry Pi. If all the instructions were followed correctly your Pi now has the capability to have information inputted on it. The next step will be to learn about the charges work and how the use of resistors and jump wires can enable more possibilities of use.
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
