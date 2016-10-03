@@ -2,7 +2,7 @@ Gabriella Farrisi
 10/3/16
 ***
 
-Directions for Raspberry Pi
+# Directions for Raspberry Pi
 
 
 The objective of this project is learning how to correctly set up a Raspberry Pi Kit. After completing these instructions, the Raspberry Pi will be set up to allow programs and code to be inputted onto the device. The instructions will also demonstrate how to wire the Pi to give it power.
