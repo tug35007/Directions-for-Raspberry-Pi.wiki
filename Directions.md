@@ -24,7 +24,7 @@ The objective of this project is learning how to correctly set up a Raspberry Pi
 * Resistor- small metal piece with a wire coming out from each side, regulates the flow of electrical current
 * SD card writer
 * Power for the Raspberry Pi (battery)
-
+* Serial2USB cable
 ***
 
 
@@ -36,7 +36,7 @@ The objective of this project is learning how to correctly set up a Raspberry Pi
 	* Lid piece gets placed on top
 ##Directions for Use
 	* Take off lid and connect ribbon 
-	*Connect T Cobbler to bread board
+	* Connect T Cobbler to bread board
 	* Place remaining side of ribbon onto the T Cobbler
 	* To give power plug micro USB cord into the pi and connect to power source
 ##Directions for LED
@@ -46,5 +46,4 @@ Before beginning the specification of the LED will have to be read. This will te
 
 ##Summary
 The instructions given will give you the basic information to correctly assemble the Raspberry Pi. If all the instructions were followed correctly your Pi now has the capability to have information inputted on it. The next step will be to learn about the charges work and how the use of resistors and jump wires can enable more possibilities of use.
-
 
