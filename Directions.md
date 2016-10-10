@@ -22,7 +22,8 @@ The objective of this project is learning how to correctly set up a Raspberry Pi
 * Jump Wires- miscellaneous wires that carry the current to different locations
 * LED- small plastic colors that have two wires coming out (one shorter and one smaller)
 * Resistor- small metal piece with a wire coming out from each side, regulates the flow of electrical current
-
+* SD card writer
+* Power for the Raspberry Pi (battery)
 
 ***
 
