@@ -25,7 +25,6 @@ The objective of this project is learning how to correctly set up a Raspberry Pi
 * SD card writer
 * Power for the Raspberry Pi (battery)
 * Serial2USB cable
-***
 
 
 ##Set Up 
