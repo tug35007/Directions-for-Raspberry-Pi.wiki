@@ -46,3 +46,9 @@ Before beginning the specification of the LED will have to be read. This will te
 ##Summary
 The instructions given will give you the basic information to correctly assemble the Raspberry Pi. If all the instructions were followed correctly your Pi now has the capability to have information inputted on it. The next step will be to learn about the charges work and how the use of resistors and jump wires can enable more possibilities of use.
 
+##FAQ
+
+     * Does the volume of the battery effect the brightness of light?
+
+     * Which material also can let the Raspberry Pi to light up the LED?
+
